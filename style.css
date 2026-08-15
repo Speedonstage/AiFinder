@@ -1,0 +1,48 @@
+
+
+body {
+     color: rgb(252, 7, 7)
+}
+
+h1 {
+    font-family: verdana;
+    color: black;
+    font-size: 20px;
+}
+
+p {
+    font-family: verdana;
+    font-size: 18px;
+    color: rgb(0, 0, 0);
+}
+
+button {
+    background-color: rgb(211, 14, 14)
+    ;
+    color: white;
+    font-size: 18px;
+    padding: 15px 25px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+p2 {
+    font-weight: bold;
+    text-decoration: underline;
+    font-size: 25px;
+}
+
+.home-link {
+    font-size: 16px;
+    color: rgb(21, 20, 20);
+    text-decoration: none;
+}
+
+.home-link:hover {
+    text-decoration: underline;
+}
+
+.bild-text {
+    margin-top: 550px;
+}
